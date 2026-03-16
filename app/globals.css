@@ -1,0 +1,12 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary: #1A1A2E;
+  --secondary: #00FFC2;
+}
+
+body {
+  @apply bg-gray-900 text-white;
+}
